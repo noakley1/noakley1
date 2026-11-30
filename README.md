@@ -1,5 +1,6 @@
-## Hi there 👋
-
+## Hi there! 👋 Welcome to my profile
+I am writing some code about <b>landslides</b>:mountain: and <b>intense rainfall</b>⛈️<br>
+I am currently <i>learning</i> how to use github🌱
 <!--
 **noakley1/noakley1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
